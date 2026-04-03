@@ -1,0 +1,3011 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT. Hashimoto Indo Trust — LPK Japan Placement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================
+   CSS VARIABLES & RESET
+   ============================================ */
+:root {
+  --navy:       #0B1F4B;
+  --navy-deep:  #060F28;
+  --navy-mid:   #112460;
+  --navy-light: #1a3a7a;
+  --gold:       #C9A844;
+  --gold-light: #E2C97E;
+  --gold-pale:  #F0E4B8;
+  --red:        #A8001C;
+  --red-bright: #CC1929;
+  --ivory:      #F7F2E8;
+  --ivory-dark: #EDE5D5;
+  --white:      #FFFFFF;
+  --black:      #0A0A0A;
+  --gray:       #8A8A8A;
+  --gray-light: #C8C8C8;
+
+  --font-head:  'Shippori Mincho B1', 'Noto Serif JP', serif;
+  --font-body:  'Outfit', sans-serif;
+  --font-jp:    'Noto Serif JP', serif;
+
+  --transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+  --shadow-gold: 0 4px 30px rgba(201,168,68,0.25);
+  --shadow-dark: 0 8px 40px rgba(6,15,40,0.5);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--navy-deep);
+  color: var(--ivory);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy-deep); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.section-label::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.section-title {
+  font-family: var(--font-head);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--white);
+}
+
+.section-title .gold { color: var(--gold); }
+.section-title .jp {
+  font-family: var(--font-jp);
+  font-size: 0.65em;
+  color: var(--gold-light);
+  opacity: 0.7;
+  display: block;
+  font-weight: 300;
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+}
+
+.gold-line {
+  width: 64px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  margin-top: 16px;
+  border-radius: 2px;
+}
+
+/* Reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+.reveal-delay-5 { transition-delay: 0.5s; }
+
+/* Ornamental border */
+.ornament-border {
+  position: relative;
+  border: 1px solid rgba(201,168,68,0.3);
+}
+.ornament-border::before, .ornament-border::after {
+  content: '◆';
+  position: absolute;
+  color: var(--gold);
+  font-size: 10px;
+  line-height: 1;
+}
+.ornament-border::before { top: -6px; left: -6px; }
+.ornament-border::after  { bottom: -6px; right: -6px; }
+
+/* Asanoha background pattern */
+.asanoha-bg {
+  position: relative;
+  overflow: hidden;
+}
+.asanoha-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z' fill='none' stroke='rgba(201,168,68,0.04)' stroke-width='0.5'/%3E%3Cpath d='M30 10 L50 30 L30 50 L10 30 Z' fill='none' stroke='rgba(201,168,68,0.04)' stroke-width='0.5'/%3E%3Cline x1='30' y1='0' x2='30' y2='60' stroke='rgba(201,168,68,0.03)' stroke-width='0.5'/%3E%3Cline x1='0' y1='30' x2='60' y2='30' stroke='rgba(201,168,68,0.03)' stroke-width='0.5'/%3E%3Cline x1='0' y1='0' x2='60' y2='60' stroke='rgba(201,168,68,0.025)' stroke-width='0.5'/%3E%3Cline x1='60' y1='0' x2='0' y2='60' stroke='rgba(201,168,68,0.025)' stroke-width='0.5'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  border-radius: 2px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: var(--transition);
+  border: none;
+  text-transform: uppercase;
+}
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: var(--navy-deep);
+  box-shadow: 0 4px 20px rgba(201,168,68,0.4);
+}
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(201,168,68,0.6);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+.btn-outline:hover {
+  background: var(--gold);
+  color: var(--navy-deep);
+}
+.btn-navy {
+  background: var(--navy);
+  color: var(--white);
+  border: 1px solid rgba(201,168,68,0.3);
+}
+.btn-navy:hover {
+  background: var(--navy-light);
+  border-color: var(--gold);
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+.badge-hot  { background: var(--red-bright); color: var(--white); }
+.badge-new  { background: var(--gold); color: var(--navy-deep); }
+.badge-live { background: #006633; color: var(--white); }
+.badge-urgent { background: var(--red); color: var(--white); animation: pulse-badge 1.5s infinite; }
+
+@keyframes pulse-badge {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* ============================================
+   FLOATING WHATSAPP
+   ============================================ */
+.float-wa {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.float-wa-label {
+  background: var(--navy);
+  color: var(--white);
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid rgba(201,168,68,0.3);
+  box-shadow: var(--shadow-dark);
+  opacity: 0;
+  transform: translateX(10px);
+  transition: var(--transition);
+  white-space: nowrap;
+}
+.float-wa:hover .float-wa-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+.float-wa-btn {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25D366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+  cursor: pointer;
+  position: relative;
+  transition: var(--transition);
+}
+.float-wa-btn:hover { transform: scale(1.1); }
+.float-wa-btn::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid rgba(37,211,102,0.4);
+  animation: wa-pulse 2s infinite;
+}
+@keyframes wa-pulse {
+  0%   { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+.float-wa-btn svg { width: 28px; height: 28px; fill: white; }
+
+/* ============================================
+   ANNOUNCEMENT BANNER
+   ============================================ */
+#announcement-banner {
+  background: linear-gradient(135deg, var(--red) 0%, #8B0015 100%);
+  color: var(--white);
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  position: relative;
+  z-index: 1000;
+  letter-spacing: 0.3px;
+}
+#announcement-banner a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  font-weight: 600;
+}
+#announcement-banner .close-banner {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  opacity: 0.7;
+  background: none;
+  border: none;
+  color: white;
+  line-height: 1;
+}
+#announcement-banner .close-banner:hover { opacity: 1; }
+
+/* ============================================
+   NAVBAR
+   ============================================ */
+#navbar {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(6,15,40,0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,68,0.2);
+  transition: all 0.3s ease;
+}
+#navbar.scrolled {
+  box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+  border-bottom-color: rgba(201,168,68,0.4);
+}
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  gap: 24px;
+}
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+.logo-mark {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-jp);
+  font-size: 18px;
+  color: var(--navy-deep);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.logo-text { line-height: 1.2; }
+.logo-text .name {
+  font-family: var(--font-head);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.5px;
+}
+.logo-text .sub {
+  font-size: 10px;
+  color: var(--gold);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+  justify-content: center;
+}
+.navbar-menu a {
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(247,242,232,0.75);
+  border-radius: 2px;
+  transition: var(--transition);
+  position: relative;
+  white-space: nowrap;
+}
+.navbar-menu a::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 14px;
+  right: 14px;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+.navbar-menu a:hover { color: var(--gold); }
+.navbar-menu a:hover::after { transform: scaleX(1); }
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.lang-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 1px solid rgba(201,168,68,0.3);
+  border-radius: 2px;
+  overflow: hidden;
+  font-size: 12px;
+}
+.lang-toggle button {
+  padding: 6px 12px;
+  background: none;
+  border: none;
+  color: rgba(247,242,232,0.6);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-weight: 600;
+  transition: var(--transition);
+  font-size: 12px;
+}
+.lang-toggle button.active {
+  background: var(--gold);
+  color: var(--navy-deep);
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 8px;
+}
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--gold);
+  transition: var(--transition);
+  border-radius: 1px;
+}
+
+/* Mobile Menu */
+#mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: var(--navy-deep);
+  border-top: 1px solid rgba(201,168,68,0.2);
+  border-bottom: 1px solid rgba(201,168,68,0.2);
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease;
+}
+#mobile-menu.open { max-height: 600px; }
+#mobile-menu a {
+  padding: 14px 24px;
+  font-size: 14px;
+  color: var(--ivory);
+  border-bottom: 1px solid rgba(201,168,68,0.08);
+  transition: var(--transition);
+}
+#mobile-menu a:hover {
+  color: var(--gold);
+  background: rgba(201,168,68,0.05);
+  padding-left: 32px;
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+#hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+.hero-bg-slides {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+  background-size: cover;
+  background-position: center;
+}
+.hero-slide.active { opacity: 1; }
+.hero-slide-1 { background: linear-gradient(135deg, #0B1F4B 0%, #060F28 40%, #1a0a00 100%); }
+.hero-slide-2 { background: linear-gradient(135deg, #060F28 0%, #0B1F4B 50%, #0a1a00 100%); }
+.hero-slide-3 { background: linear-gradient(135deg, #1a0020 0%, #060F28 50%, #0B1F4B 100%); }
+.hero-slide-4 { background: linear-gradient(225deg, #0B1F4B 0%, #060F28 100%); }
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(6,15,40,0.92) 0%,
+    rgba(6,15,40,0.7) 55%,
+    rgba(6,15,40,0.3) 100%
+  );
+  z-index: 1;
+}
+
+/* Kanji watermark */
+.hero-kanji {
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-jp);
+  font-size: clamp(200px, 22vw, 320px);
+  font-weight: 700;
+  color: rgba(201,168,68,0.04);
+  letter-spacing: -10px;
+  writing-mode: vertical-rl;
+  user-select: none;
+  z-index: 1;
+  line-height: 1;
+}
+
+/* Diagonal red accent */
+.hero-red-bar {
+  position: absolute;
+  top: 0;
+  right: 35%;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, transparent 0%, var(--red) 20%, var(--red-bright) 50%, var(--red) 80%, transparent 100%);
+  opacity: 0.6;
+  transform: skewX(-8deg);
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 680px;
+  padding: 100px 0 60px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(201,168,68,0.1);
+  border: 1px solid rgba(201,168,68,0.3);
+  padding: 6px 16px;
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: 24px;
+}
+.hero-badge span.dot {
+  width: 6px; height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  animation: dot-blink 2s infinite;
+}
+@keyframes dot-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.hero-title {
+  font-family: var(--font-head);
+  font-size: clamp(36px, 5.5vw, 72px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+.hero-title .gold-shimmer {
+  background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 40%, var(--gold) 80%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+}
+@keyframes shimmer {
+  to { background-position: 200% center; }
+}
+.hero-subtitle-jp {
+  font-family: var(--font-jp);
+  font-size: clamp(14px, 2vw, 20px);
+  color: rgba(201,168,68,0.6);
+  letter-spacing: 4px;
+  margin-bottom: 24px;
+  font-weight: 300;
+}
+.hero-desc {
+  font-size: clamp(15px, 1.5vw, 18px);
+  color: rgba(247,242,232,0.75);
+  line-height: 1.7;
+  margin-bottom: 40px;
+  max-width: 520px;
+}
+.hero-cta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 60px;
+}
+.hero-stats-mini {
+  display: flex;
+  gap: 32px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(201,168,68,0.2);
+}
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.hero-stat .num {
+  font-family: var(--font-head);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gold);
+}
+.hero-stat .lbl {
+  font-size: 12px;
+  color: rgba(247,242,232,0.55);
+  letter-spacing: 0.5px;
+}
+
+/* Hero slideshow indicators */
+.hero-indicators {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 5;
+}
+.hero-ind {
+  width: 32px; height: 3px;
+  background: rgba(201,168,68,0.3);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.hero-ind.active {
+  background: var(--gold);
+  width: 56px;
+}
+
+/* ============================================
+   MARQUEE DIVIDER
+   ============================================ */
+.marquee-section {
+  background: var(--red);
+  padding: 14px 0;
+  overflow: hidden;
+  position: relative;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 20s linear infinite;
+}
+.marquee-item {
+  font-family: var(--font-jp);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  color: rgba(255,255,255,0.9);
+  padding: 0 40px;
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+.marquee-item .sep { color: var(--gold-light); margin: 0 10px; }
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ============================================
+   TRUST BAR
+   ============================================ */
+#trust {
+  padding: 40px 0;
+  background: var(--navy);
+  border-bottom: 1px solid rgba(201,168,68,0.15);
+}
+.trust-grid {
+  display: flex;
+  gap: 0;
+  align-items: stretch;
+}
+.trust-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 28px;
+  border-right: 1px solid rgba(201,168,68,0.12);
+}
+.trust-item:last-child { border-right: none; }
+.trust-icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(201,168,68,0.1);
+  border: 1px solid rgba(201,168,68,0.25);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.trust-text .t { font-size: 13px; font-weight: 600; color: var(--white); line-height: 1.3; }
+.trust-text .s { font-size: 11px; color: var(--gray); margin-top: 2px; }
+
+/* ============================================
+   STATS BAR
+   ============================================ */
+#stats {
+  padding: 80px 0;
+  background: var(--navy-deep);
+  position: relative;
+  overflow: hidden;
+}
+#stats .kanji-bg {
+  position: absolute;
+  font-family: var(--font-jp);
+  font-size: 280px;
+  color: rgba(201,168,68,0.025);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(201,168,68,0.12);
+  border: 1px solid rgba(201,168,68,0.12);
+  position: relative;
+  z-index: 1;
+}
+.stat-card {
+  background: var(--navy);
+  padding: 48px 32px;
+  text-align: center;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+.stat-card:hover::before { transform: scaleX(1); }
+.stat-card:hover { background: var(--navy-mid); }
+.stat-num {
+  font-family: var(--font-head);
+  font-size: clamp(36px, 4vw, 56px);
+  font-weight: 800;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.stat-num .unit { font-size: 0.5em; font-weight: 400; }
+.stat-label { font-size: 14px; color: rgba(247,242,232,0.65); letter-spacing: 0.5px; }
+.stat-jp {
+  font-family: var(--font-jp);
+  font-size: 11px;
+  color: rgba(201,168,68,0.5);
+  margin-top: 6px;
+  letter-spacing: 2px;
+}
+
+/* ============================================
+   SECTION STANDARD HEADER
+   ============================================ */
+.section-header {
+  margin-bottom: 56px;
+}
+.section-header.centered {
+  text-align: center;
+}
+.section-header.centered .gold-line {
+  margin-left: auto;
+  margin-right: auto;
+}
+.section-header.centered .section-label {
+  justify-content: center;
+}
+.section-header.centered .section-label::before {
+  display: none;
+}
+
+/* ============================================
+   JOBS SECTION
+   ============================================ */
+#jobs {
+  padding: 100px 0;
+  background: var(--navy-deep);
+  position: relative;
+}
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.job-card {
+  background: var(--navy);
+  border: 1px solid rgba(201,168,68,0.12);
+  border-radius: 2px;
+  overflow: hidden;
+  transition: var(--transition);
+  position: relative;
+}
+.job-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(201,168,68,0.4);
+  box-shadow: var(--shadow-gold);
+}
+.job-card-header {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid rgba(201,168,68,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.job-badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.job-card-body { padding: 20px 24px; }
+.job-title {
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+.job-title-jp {
+  font-family: var(--font-jp);
+  font-size: 11px;
+  color: rgba(201,168,68,0.6);
+  letter-spacing: 2px;
+}
+.job-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+.job-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(247,242,232,0.65);
+}
+.job-meta-item .ico { font-size: 14px; }
+.job-salary {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+.job-salary span { font-size: 13px; font-weight: 400; color: var(--gray); }
+.job-card-footer {
+  padding: 16px 24px;
+  border-top: 1px solid rgba(201,168,68,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.job-quota { font-size: 12px; color: var(--gray); }
+.job-quota strong { color: var(--gold-light); }
+
+/* ============================================
+   PROGRAM SECTION
+   ============================================ */
+#program {
+  padding: 100px 0;
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+}
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.program-card {
+  background: var(--navy-deep);
+  border: 1px solid rgba(201,168,68,0.15);
+  border-radius: 2px;
+  overflow: hidden;
+  transition: var(--transition);
+  position: relative;
+}
+.program-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 40px rgba(201,168,68,0.2);
+}
+.program-card-img {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  position: relative;
+  overflow: hidden;
+}
+.program-card-img-1 { background: linear-gradient(135deg, #0d1a3a, #1a3a6a); }
+.program-card-img-2 { background: linear-gradient(135deg, #1a0a00, #3a1a00); }
+.program-card-img-3 { background: linear-gradient(135deg, #0a1a0a, #1a3a1a); }
+.program-card-img .kanji-overlay {
+  position: absolute;
+  font-family: var(--font-jp);
+  font-size: 80px;
+  color: rgba(255,255,255,0.04);
+  right: 10px;
+  bottom: -10px;
+}
+.program-card-body { padding: 28px 24px; }
+.program-num {
+  font-family: var(--font-jp);
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+}
+.program-name {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+.program-desc {
+  font-size: 14px;
+  color: rgba(247,242,232,0.65);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.program-features {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+.program-feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(247,242,232,0.7);
+}
+.program-feature::before {
+  content: '◆';
+  color: var(--gold);
+  font-size: 8px;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   SEKTOR SECTION
+   ============================================ */
+#sektor {
+  padding: 100px 0;
+  background: var(--navy-deep);
+}
+.sektor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.sektor-card {
+  background: var(--navy);
+  border: 1px solid rgba(201,168,68,0.1);
+  border-radius: 2px;
+  padding: 32px 20px;
+  text-align: center;
+  transition: var(--transition);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.sektor-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(201,168,68,0.05), transparent);
+  opacity: 0;
+  transition: var(--transition);
+}
+.sektor-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-gold);
+}
+.sektor-card:hover::before { opacity: 1; }
+.sektor-icon { font-size: 40px; margin-bottom: 16px; }
+.sektor-name {
+  font-family: var(--font-head);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+.sektor-jp {
+  font-family: var(--font-jp);
+  font-size: 11px;
+  color: rgba(201,168,68,0.5);
+  letter-spacing: 2px;
+}
+.sektor-count {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--gold-light);
+  font-weight: 600;
+}
+
+/* ============================================
+   BATCH SECTION
+   ============================================ */
+#batch {
+  padding: 100px 0;
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+}
+.batch-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.batch-content .batch-title {
+  font-family: var(--font-head);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+.batch-content .batch-desc {
+  font-size: 15px;
+  color: rgba(247,242,232,0.65);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+.batch-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+.batch-step {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.batch-step-num {
+  width: 36px;
+  height: 36px;
+  background: rgba(201,168,68,0.1);
+  border: 1px solid rgba(201,168,68,0.3);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-jp);
+  font-size: 13px;
+  color: var(--gold);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.batch-step-text .t { font-size: 14px; font-weight: 600; color: var(--white); }
+.batch-step-text .s { font-size: 12px; color: var(--gray); margin-top: 2px; }
+.batch-visual {
+  position: relative;
+}
+.batch-card {
+  background: var(--navy-deep);
+  border: 1px solid rgba(201,168,68,0.25);
+  border-radius: 2px;
+  padding: 36px;
+  position: relative;
+  overflow: hidden;
+}
+.batch-card::before {
+  content: '第';
+  position: absolute;
+  right: -20px;
+  bottom: -30px;
+  font-family: var(--font-jp);
+  font-size: 180px;
+  color: rgba(201,168,68,0.04);
+  line-height: 1;
+  pointer-events: none;
+}
+.batch-card .bc-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.batch-card .bc-num {
+  font-family: var(--font-head);
+  font-size: 52px;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.batch-card .bc-num .bc-suffix {
+  font-size: 20px;
+  color: var(--gold);
+}
+.batch-card .bc-period {
+  font-size: 15px;
+  color: rgba(247,242,232,0.6);
+  margin-bottom: 24px;
+}
+.batch-card-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.bc-stat {
+  padding: 16px;
+  background: rgba(201,168,68,0.06);
+  border: 1px solid rgba(201,168,68,0.12);
+  border-radius: 2px;
+  text-align: center;
+}
+.bc-stat .v { font-family: var(--font-head); font-size: 24px; font-weight: 700; color: var(--gold); }
+.bc-stat .l { font-size: 11px; color: var(--gray); margin-top: 4px; }
+.batch-deadline {
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: rgba(168,0,28,0.15);
+  border: 1px solid rgba(168,0,28,0.3);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #ff8080;
+}
+
+/* ============================================
+   MITRA LPK SECTION
+   ============================================ */
+#mitra {
+  padding: 100px 0;
+  background: var(--navy-deep);
+}
+.mitra-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+.mitra-card {
+  background: var(--navy);
+  border: 1px solid rgba(201,168,68,0.12);
+  border-radius: 2px;
+  padding: 24px 16px;
+  text-align: center;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.mitra-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-gold);
+}
+.mitra-logo-placeholder {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, rgba(201,168,68,0.15), rgba(201,168,68,0.05));
+  border: 1px solid rgba(201,168,68,0.25);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-jp);
+  font-size: 16px;
+  color: var(--gold);
+  font-weight: 700;
+  margin: 0 auto 12px;
+}
+.mitra-name {
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+.mitra-city {
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+.mitra-type {
+  font-size: 10px;
+  color: var(--gray);
+  letter-spacing: 0.5px;
+}
+
+/* ============================================
+   WHY US (USP) SECTION
+   ============================================ */
+#usp {
+  padding: 100px 0;
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+}
+.usp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.usp-card {
+  background: var(--navy-deep);
+  border: 1px solid rgba(201,168,68,0.15);
+  border-radius: 2px;
+  padding: 40px 32px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.usp-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 16px 48px rgba(201,168,68,0.15);
+}
+.usp-num {
+  font-family: var(--font-jp);
+  font-size: 56px;
+  font-weight: 700;
+  color: rgba(201,168,68,0.1);
+  line-height: 1;
+  margin-bottom: 16px;
+}
+.usp-icon { font-size: 32px; margin-bottom: 20px; }
+.usp-title {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+.usp-desc {
+  font-size: 14px;
+  color: rgba(247,242,232,0.6);
+  line-height: 1.7;
+}
+.usp-card-accent {
+  position: absolute;
+  top: 0; left: 0;
+  width: 4px; height: 100%;
+  background: linear-gradient(180deg, var(--gold), transparent);
+  opacity: 0;
+  transition: var(--transition);
+}
+.usp-card:hover .usp-card-accent { opacity: 1; }
+
+/* ============================================
+   ALUMNI / TESTIMONIAL SECTION
+   ============================================ */
+#alumni {
+  padding: 100px 0;
+  background: var(--navy-deep);
+  position: relative;
+}
+.alumni-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.alumni-card {
+  background: var(--navy);
+  border: 1px solid rgba(201,168,68,0.12);
+  border-radius: 2px;
+  padding: 36px 28px;
+  position: relative;
+  transition: var(--transition);
+  overflow: hidden;
+}
+.alumni-card::before {
+  content: '""';
+  font-family: Georgia, serif;
+  font-size: 100px;
+  color: rgba(201,168,68,0.06);
+  position: absolute;
+  top: -10px;
+  left: 16px;
+  line-height: 1;
+  pointer-events: none;
+}
+.alumni-card:hover {
+  border-color: rgba(201,168,68,0.4);
+  box-shadow: var(--shadow-gold);
+}
+.alumni-quote {
+  font-size: 15px;
+  color: rgba(247,242,232,0.8);
+  line-height: 1.75;
+  margin-bottom: 24px;
+  font-style: italic;
+  position: relative;
+  z-index: 1;
+}
+.alumni-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.alumni-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy-deep);
+  flex-shrink: 0;
+}
+.alumni-info .name { font-size: 14px; font-weight: 600; color: var(--white); }
+.alumni-info .loc  { font-size: 12px; color: var(--gold); margin-top: 2px; }
+.alumni-stars { margin-top: 8px; color: var(--gold); font-size: 12px; letter-spacing: 2px; }
+
+/* ============================================
+   LEGALITAS SECTION
+   ============================================ */
+#legalitas {
+  padding: 80px 0;
+  background: var(--navy);
+}
+.legal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.legal-card {
+  background: var(--navy-deep);
+  border: 1px solid rgba(201,168,68,0.12);
+  border-radius: 2px;
+  padding: 32px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  transition: var(--transition);
+}
+.legal-card:hover {
+  border-color: rgba(201,168,68,0.4);
+  transform: translateY(-2px);
+}
+.legal-icon-wrap {
+  width: 52px;
+  height: 52px;
+  background: rgba(201,168,68,0.08);
+  border: 1px solid rgba(201,168,68,0.2);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+.legal-title { font-family: var(--font-head); font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 6px; }
+.legal-num   { font-size: 12px; color: var(--gold); letter-spacing: 1px; margin-bottom: 6px; }
+.legal-desc  { font-size: 13px; color: rgba(247,242,232,0.55); line-height: 1.5; }
+
+/* ============================================
+   BERITA SECTION
+   ============================================ */
+#berita {
+  padding: 100px 0;
+  background: var(--navy-deep);
+}
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.news-card {
+  background: var(--navy);
+  border: 1px solid rgba(201,168,68,0.1);
+  border-radius: 2px;
+  overflow: hidden;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.news-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(201,168,68,0.35);
+  box-shadow: var(--shadow-gold);
+}
+.news-img {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  position: relative;
+  overflow: hidden;
+}
+.news-img-1 { background: linear-gradient(135deg, #0d2240, #1a3a6a); }
+.news-img-2 { background: linear-gradient(135deg, #1a1000, #3a2a00); }
+.news-img-3 { background: linear-gradient(135deg, #001a10, #003320); }
+.news-body { padding: 24px; }
+.news-cat {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+.news-title {
+  font-family: var(--font-head);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+.news-excerpt { font-size: 13px; color: rgba(247,242,232,0.55); line-height: 1.6; margin-bottom: 16px; }
+.news-meta { font-size: 11px; color: var(--gray); display: flex; gap: 12px; }
+
+/* ============================================
+   FAQ SECTION
+   ============================================ */
+#faq {
+  padding: 100px 0;
+  background: var(--navy);
+}
+.faq-inner {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 64px;
+  align-items: start;
+}
+.faq-sidebar {
+  position: sticky;
+  top: 100px;
+}
+.faq-sidebar p {
+  font-size: 14px;
+  color: rgba(247,242,232,0.6);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+.faq-contact {
+  background: var(--navy-deep);
+  border: 1px solid rgba(201,168,68,0.2);
+  border-radius: 2px;
+  padding: 24px;
+}
+.faq-contact .fc-label { font-size: 12px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+.faq-contact .fc-num  { font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+.faq-contact .fc-sub  { font-size: 12px; color: var(--gray); }
+.faq-list { display: flex; flex-direction: column; gap: 12px; }
+.faq-item {
+  background: var(--navy-deep);
+  border: 1px solid rgba(201,168,68,0.12);
+  border-radius: 2px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+.faq-item.open { border-color: rgba(201,168,68,0.35); }
+.faq-question {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--white);
+  transition: var(--transition);
+  user-select: none;
+}
+.faq-question:hover { color: var(--gold); }
+.faq-item.open .faq-question { color: var(--gold); }
+.faq-arrow {
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(201,168,68,0.3);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: var(--gold);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+.faq-item.open .faq-arrow { transform: rotate(45deg); }
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+.faq-answer-inner {
+  padding: 0 24px 20px;
+  font-size: 14px;
+  color: rgba(247,242,232,0.65);
+  line-height: 1.7;
+  border-top: 1px solid rgba(201,168,68,0.1);
+  padding-top: 16px;
+}
+.faq-item.open .faq-answer { max-height: 300px; }
+
+/* ============================================
+   CONTACT SECTION
+   ============================================ */
+#contact {
+  padding: 100px 0;
+  background: var(--navy-deep);
+  position: relative;
+  overflow: hidden;
+}
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 64px;
+  align-items: start;
+}
+.contact-info h3 {
+  font-family: var(--font-head);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+.contact-info p {
+  font-size: 15px;
+  color: rgba(247,242,232,0.6);
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+.contact-list { display: flex; flex-direction: column; gap: 16px; margin-bottom: 36px; }
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.contact-item .ico-wrap {
+  width: 40px; height: 40px;
+  background: rgba(201,168,68,0.08);
+  border: 1px solid rgba(201,168,68,0.2);
+  border-radius: 2px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+.contact-item .txt .t { font-size: 13px; font-weight: 600; color: var(--white); }
+.contact-item .txt .s { font-size: 13px; color: rgba(247,242,232,0.55); margin-top: 2px; }
+.contact-form {
+  background: var(--navy);
+  border: 1px solid rgba(201,168,68,0.15);
+  border-radius: 2px;
+  padding: 40px 36px;
+}
+.contact-form h4 {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 28px;
+}
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { margin-bottom: 20px; }
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  background: var(--navy-deep);
+  border: 1px solid rgba(201,168,68,0.2);
+  border-radius: 2px;
+  padding: 12px 16px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ivory);
+  outline: none;
+  transition: var(--transition);
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(201,168,68,0.1);
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder { color: rgba(247,242,232,0.3); }
+.form-group select option { background: var(--navy-deep); }
+.form-group textarea { resize: vertical; min-height: 100px; }
+
+/* ============================================
+   FOOTER
+   ============================================ */
+#footer {
+  background: var(--black);
+  border-top: 1px solid rgba(201,168,68,0.2);
+}
+.footer-top {
+  padding: 72px 0 48px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+.footer-brand .logo-mark { margin-bottom: 16px; }
+.footer-brand p {
+  font-size: 13px;
+  color: rgba(247,242,232,0.45);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  max-width: 240px;
+}
+.footer-social { display: flex; gap: 10px; }
+.footer-social a {
+  width: 36px; height: 36px;
+  border: 1px solid rgba(201,168,68,0.2);
+  border-radius: 2px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+  color: rgba(247,242,232,0.5);
+  transition: var(--transition);
+}
+.footer-social a:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(201,168,68,0.08);
+}
+.footer-col h5 {
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(201,168,68,0.15);
+}
+.footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer-col ul li a {
+  font-size: 13px;
+  color: rgba(247,242,232,0.45);
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.footer-col ul li a::before {
+  content: '▸';
+  color: var(--gold);
+  font-size: 10px;
+}
+.footer-col ul li a:hover { color: var(--gold); }
+.footer-bottom {
+  padding: 24px 0;
+  border-top: 1px solid rgba(201,168,68,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.footer-bottom p {
+  font-size: 12px;
+  color: rgba(247,242,232,0.3);
+}
+.footer-bottom .jp-seal {
+  font-family: var(--font-jp);
+  font-size: 12px;
+  color: rgba(201,168,68,0.35);
+  letter-spacing: 3px;
+}
+
+/* Red Seal stamp decoration */
+.seal-stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px; height: 80px;
+  border: 3px solid var(--red);
+  border-radius: 50%;
+  font-family: var(--font-jp);
+  font-size: 11px;
+  color: var(--red);
+  text-align: center;
+  line-height: 1.3;
+  letter-spacing: 1px;
+  font-weight: 700;
+  transform: rotate(-12deg);
+  opacity: 0.7;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1100px) {
+  .trust-grid { flex-wrap: wrap; }
+  .trust-item { flex: 0 0 calc(50% - 1px); border-bottom: 1px solid rgba(201,168,68,0.12); }
+  .jobs-grid { grid-template-columns: repeat(2, 1fr); }
+  .sektor-grid { grid-template-columns: repeat(4, 1fr); }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 36px; }
+  .mitra-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .navbar-menu { display: none; }
+  .hamburger { display: flex; }
+  #mobile-menu { display: flex; }
+  .hero-content { max-width: 100%; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .jobs-grid { grid-template-columns: 1fr 1fr; }
+  .program-grid { grid-template-columns: 1fr; }
+  .sektor-grid { grid-template-columns: repeat(2, 1fr); }
+  .batch-inner { grid-template-columns: 1fr; gap: 40px; }
+  .usp-grid { grid-template-columns: 1fr; }
+  .alumni-grid { grid-template-columns: 1fr; }
+  .legal-grid { grid-template-columns: 1fr; }
+  .news-grid { grid-template-columns: 1fr; }
+  .faq-inner { grid-template-columns: 1fr; }
+  .faq-sidebar { position: static; }
+  .contact-inner { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .mitra-grid { grid-template-columns: repeat(3, 1fr); }
+  .form-row { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .jobs-grid { grid-template-columns: 1fr; }
+  .sektor-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-top { grid-template-columns: 1fr; }
+  .hero-stats-mini { flex-wrap: wrap; gap: 20px; }
+  .trust-item { flex: 0 0 100%; }
+  .mitra-grid { grid-template-columns: repeat(2, 1fr); }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .navbar-right .btn { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ FLOATING WHATSAPP ============ -->
+<div class="float-wa">
+  <div class="float-wa-label">Konsultasi Gratis via WA</div>
+  <a href="https://wa.me/6281234567890" target="_blank" class="float-wa-btn">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<!-- ============ ANNOUNCEMENT BANNER ============ -->
+<div id="announcement-banner">
+  🎌 &nbsp;<strong>Pendaftaran Batch 14 Dibuka!</strong>&nbsp; Kuota terbatas — <a href="#contact">Daftar sekarang</a> dan raih karir impian di Jepang.&nbsp; 🎌
+  <button class="close-banner" onclick="document.getElementById('announcement-banner').style.display='none'">✕</button>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar">
+  <div class="container">
+    <nav class="navbar-inner">
+      <a href="#" class="navbar-logo">
+        <div class="logo-mark">橋</div>
+        <div class="logo-text">
+          <div class="name">Hashimoto Indo Trust</div>
+          <div class="sub">LPK Japan Placement</div>
+        </div>
+      </a>
+      <div class="navbar-menu">
+        <a href="#jobs">Lowongan</a>
+        <a href="#program">Program</a>
+        <a href="#sektor">Sektor</a>
+        <a href="#mitra">Mitra LPK</a>
+        <a href="#usp">Tentang Kami</a>
+        <a href="#alumni">Alumni</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="navbar-right">
+        <div class="lang-toggle">
+          <button class="active" id="lang-id">ID</button>
+          <button id="lang-jp">JP</button>
+        </div>
+        <a href="#contact" class="btn btn-gold" style="padding:10px 20px;font-size:12px;">Daftar Sekarang</a>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <div id="mobile-menu">
+    <a href="#jobs">Lowongan</a>
+    <a href="#program">Program</a>
+    <a href="#sektor">Sektor Kerja</a>
+    <a href="#mitra">Mitra LPK</a>
+    <a href="#usp">Tentang Kami</a>
+    <a href="#alumni">Testimoni Alumni</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Kontak & Pendaftaran</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="hero">
+  <div class="hero-bg-slides">
+    <div class="hero-slide hero-slide-1 active"></div>
+    <div class="hero-slide hero-slide-2"></div>
+    <div class="hero-slide hero-slide-3"></div>
+    <div class="hero-slide hero-slide-4"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-kanji">夢　挑　働　誇</div>
+  <div class="hero-red-bar"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Terpercaya Sejak 2012 &nbsp;·&nbsp; Resmi Kemnaker RI
+      </div>
+      <div class="hero-subtitle-jp">橋本インドネシア・トラスト</div>
+      <h1 class="hero-title">
+        Wujudkan Impianmu<br>Berkarir di <span class="gold-shimmer">Negeri Sakura</span>
+      </h1>
+      <p class="hero-desc">
+        PT. Hashimoto Indo Trust hadir sebagai jembatan terpercaya antara tenaga kerja Indonesia dan perusahaan Jepang. Kami memandu setiap langkah — dari seleksi hingga penempatan resmi.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-gold">
+          ◆ Daftar Sekarang
+        </a>
+        <a href="#program" class="btn btn-outline">
+          Lihat Program
+        </a>
+      </div>
+      <div class="hero-stats-mini">
+        <div class="hero-stat">
+          <span class="num">2,400<span style="font-size:18px;color:var(--gold-light);">+</span></span>
+          <span class="lbl">Alumni Tersalurkan</span>
+        </div>
+        <div class="hero-stat">
+          <span class="num">48<span style="font-size:18px;color:var(--gold-light);">+</span></span>
+          <span class="lbl">Perusahaan Jepang</span>
+        </div>
+        <div class="hero-stat">
+          <span class="num">98<span style="font-size:18px;color:var(--gold-light);">%</span></span>
+          <span class="lbl">Tingkat Keberhasilan</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-indicators">
+    <div class="hero-ind active" onclick="goSlide(0)"></div>
+    <div class="hero-ind" onclick="goSlide(1)"></div>
+    <div class="hero-ind" onclick="goSlide(2)"></div>
+    <div class="hero-ind" onclick="goSlide(3)"></div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item">日本就労<span class="sep">◆</span></span>
+    <span class="marquee-item">Penempatan Resmi<span class="sep">◆</span></span>
+    <span class="marquee-item">特定技能ビザ<span class="sep">◆</span></span>
+    <span class="marquee-item">Izin Kemnaker RI<span class="sep">◆</span></span>
+    <span class="marquee-item">製造業<span class="sep">◆</span></span>
+    <span class="marquee-item">Manufaktur<span class="sep">◆</span></span>
+    <span class="marquee-item">食品加工<span class="sep">◆</span></span>
+    <span class="marquee-item">Peternakan<span class="sep">◆</span></span>
+    <span class="marquee-item">介護<span class="sep">◆</span></span>
+    <span class="marquee-item">Perawat Lansia<span class="sep">◆</span></span>
+    <span class="marquee-item">日本語研修<span class="sep">◆</span></span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item">日本就労<span class="sep">◆</span></span>
+    <span class="marquee-item">Penempatan Resmi<span class="sep">◆</span></span>
+    <span class="marquee-item">特定技能ビザ<span class="sep">◆</span></span>
+    <span class="marquee-item">Izin Kemnaker RI<span class="sep">◆</span></span>
+    <span class="marquee-item">製造業<span class="sep">◆</span></span>
+    <span class="marquee-item">Manufaktur<span class="sep">◆</span></span>
+    <span class="marquee-item">食品加工<span class="sep">◆</span></span>
+    <span class="marquee-item">Peternakan<span class="sep">◆</span></span>
+    <span class="marquee-item">介護<span class="sep">◆</span></span>
+    <span class="marquee-item">Perawat Lansia<span class="sep">◆</span></span>
+    <span class="marquee-item">日本語研修<span class="sep">◆</span></span>
+  </div>
+</div>
+
+<!-- ============ TRUST BAR ============ -->
+<section id="trust">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <div class="trust-icon">🏛️</div>
+        <div class="trust-text">
+          <div class="t">Izin Resmi Kemnaker RI</div>
+          <div class="s">No. KEP-157/MEN/2012</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🇯🇵</div>
+        <div class="trust-text">
+          <div class="t">Terdaftar JITCO Jepang</div>
+          <div class="s">Japan Int'l Trainee Cooperation</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">✅</div>
+        <div class="trust-text">
+          <div class="t">Sertifikasi ISO 9001:2015</div>
+          <div class="s">Manajemen Mutu Internasional</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">⭐</div>
+        <div class="trust-text">
+          <div class="t">Mitra BNSP Terakreditasi</div>
+          <div class="s">Badan Nasional Sertifikasi Profesi</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🤝</div>
+        <div class="trust-text">
+          <div class="t">Anggota APJATI Aktif</div>
+          <div class="s">Asosiasi PJTKI Indonesia</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS BAR ============ -->
+<section id="stats" class="asanoha-bg">
+  <div class="kanji-bg">実績</div>
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Pencapaian Kami</div>
+      <h2 class="section-title"><span class="jp">実績・数字</span>Angka yang <span class="gold">Bicara</span></h2>
+      <div class="gold-line" style="margin:16px auto 0;"></div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-num"><span class="counter" data-target="2400">0</span><span class="unit">+</span></div>
+        <div class="stat-label">Alumni Tersalurkan</div>
+        <div class="stat-jp">就労者数</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-1">
+        <div class="stat-num"><span class="counter" data-target="48">0</span><span class="unit">社</span></div>
+        <div class="stat-label">Mitra Perusahaan Jepang</div>
+        <div class="stat-jp">日本企業</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-2">
+        <div class="stat-num"><span class="counter" data-target="98">0</span><span class="unit">%</span></div>
+        <div class="stat-label">Tingkat Keberhasilan</div>
+        <div class="stat-jp">成功率</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-3">
+        <div class="stat-num"><span class="counter" data-target="12">0</span><span class="unit">+</span></div>
+        <div class="stat-label">Tahun Pengalaman</div>
+        <div class="stat-jp">経験年数</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOBS SECTION ============ -->
+<section id="jobs" class="asanoha-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Lowongan Tersedia</div>
+      <h2 class="section-title"><span class="jp">求人情報</span>Posisi yang Sedang <span class="gold">Dibutuhkan</span></h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="jobs-grid">
+      <!-- Job 1 -->
+      <div class="job-card reveal">
+        <div class="job-card-header">
+          <div>
+            <div class="job-badge-row">
+              <span class="badge badge-hot">HOT</span>
+              <span class="badge badge-urgent">URGENT</span>
+            </div>
+          </div>
+          <div style="text-align:right;font-size:11px;color:var(--gray);">Batas: 30 Apr</div>
+        </div>
+        <div class="job-card-body">
+          <div class="job-title">Operator Manufaktur Otomotif</div>
+          <div class="job-title-jp">自動車部品製造オペレーター</div>
+          <div class="job-salary">¥180,000 <span>/ bulan</span></div>
+          <div class="job-meta">
+            <div class="job-meta-item"><span class="ico">📍</span> Aichi Prefecture</div>
+            <div class="job-meta-item"><span class="ico">⏰</span> Kontrak 3 Tahun</div>
+            <div class="job-meta-item"><span class="ico">🎓</span> Min. SMA/SMK Sederajat</div>
+            <div class="job-meta-item"><span class="ico">🗣️</span> JLPT N4 / Lulus Tes HIT</div>
+          </div>
+        </div>
+        <div class="job-card-footer">
+          <div class="job-quota">Kuota: <strong>12 Orang</strong></div>
+          <a href="#contact" class="btn btn-gold" style="padding:8px 18px;font-size:12px;">Lamar</a>
+        </div>
+      </div>
+      <!-- Job 2 -->
+      <div class="job-card reveal reveal-delay-1">
+        <div class="job-card-header">
+          <div><span class="badge badge-new">NEW</span></div>
+          <div style="text-align:right;font-size:11px;color:var(--gray);">Batas: 15 Mei</div>
+        </div>
+        <div class="job-card-body">
+          <div class="job-title">Pengolahan Makanan & Minuman</div>
+          <div class="job-title-jp">食品・飲料加工作業員</div>
+          <div class="job-salary">¥165,000 <span>/ bulan</span></div>
+          <div class="job-meta">
+            <div class="job-meta-item"><span class="ico">📍</span> Hokkaido</div>
+            <div class="job-meta-item"><span class="ico">⏰</span> Kontrak 3 Tahun</div>
+            <div class="job-meta-item"><span class="ico">🎓</span> Min. SMA/SMK</div>
+            <div class="job-meta-item"><span class="ico">🗣️</span> JLPT N5 / Kursus HIT</div>
+          </div>
+        </div>
+        <div class="job-card-footer">
+          <div class="job-quota">Kuota: <strong>20 Orang</strong></div>
+          <a href="#contact" class="btn btn-gold" style="padding:8px 18px;font-size:12px;">Lamar</a>
+        </div>
+      </div>
+      <!-- Job 3 -->
+      <div class="job-card reveal reveal-delay-2">
+        <div class="job-card-header">
+          <div>
+            <div class="job-badge-row">
+              <span class="badge badge-hot">HOT</span>
+              <span class="badge badge-live">LIVE</span>
+            </div>
+          </div>
+          <div style="text-align:right;font-size:11px;color:var(--gray);">Batas: 10 Apr</div>
+        </div>
+        <div class="job-card-body">
+          <div class="job-title">Perawat Lansia (Kaigo)</div>
+          <div class="job-title-jp">介護福祉士補助</div>
+          <div class="job-salary">¥195,000 <span>/ bulan</span></div>
+          <div class="job-meta">
+            <div class="job-meta-item"><span class="ico">📍</span> Tokyo & Osaka</div>
+            <div class="job-meta-item"><span class="ico">⏰</span> Kontrak 3+2 Tahun</div>
+            <div class="job-meta-item"><span class="ico">🎓</span> D3 Keperawatan/Sosial</div>
+            <div class="job-meta-item"><span class="ico">🗣️</span> JLPT N4 Wajib</div>
+          </div>
+        </div>
+        <div class="job-card-footer">
+          <div class="job-quota">Kuota: <strong>8 Orang</strong></div>
+          <a href="#contact" class="btn btn-gold" style="padding:8px 18px;font-size:12px;">Lamar</a>
+        </div>
+      </div>
+      <!-- Job 4 -->
+      <div class="job-card reveal reveal-delay-1">
+        <div class="job-card-header">
+          <div><span class="badge badge-new">NEW</span></div>
+          <div style="text-align:right;font-size:11px;color:var(--gray);">Batas: 20 Mei</div>
+        </div>
+        <div class="job-card-body">
+          <div class="job-title">Konstruksi & Bangunan</div>
+          <div class="job-title-jp">建設・とびの作業員</div>
+          <div class="job-salary">¥185,000 <span>/ bulan</span></div>
+          <div class="job-meta">
+            <div class="job-meta-item"><span class="ico">📍</span> Kanagawa</div>
+            <div class="job-meta-item"><span class="ico">⏰</span> Kontrak 3 Tahun</div>
+            <div class="job-meta-item"><span class="ico">🎓</span> SMK Bangunan / D3</div>
+            <div class="job-meta-item"><span class="ico">🗣️</span> JLPT N5 / Kursus HIT</div>
+          </div>
+        </div>
+        <div class="job-card-footer">
+          <div class="job-quota">Kuota: <strong>15 Orang</strong></div>
+          <a href="#contact" class="btn btn-gold" style="padding:8px 18px;font-size:12px;">Lamar</a>
+        </div>
+      </div>
+      <!-- Job 5 -->
+      <div class="job-card reveal reveal-delay-2">
+        <div class="job-card-header">
+          <div><span class="badge badge-hot">HOT</span></div>
+          <div style="text-align:right;font-size:11px;color:var(--gray);">Batas: 5 Mei</div>
+        </div>
+        <div class="job-card-body">
+          <div class="job-title">Pertanian & Perkebunan</div>
+          <div class="job-title-jp">農業・果樹作業員</div>
+          <div class="job-salary">¥155,000 <span>/ bulan</span></div>
+          <div class="job-meta">
+            <div class="job-meta-item"><span class="ico">📍</span> Nagano & Yamanashi</div>
+            <div class="job-meta-item"><span class="ico">⏰</span> Kontrak 3 Tahun</div>
+            <div class="job-meta-item"><span class="ico">🎓</span> Min. SMP + Fisik Kuat</div>
+            <div class="job-meta-item"><span class="ico">🗣️</span> JLPT N5</div>
+          </div>
+        </div>
+        <div class="job-card-footer">
+          <div class="job-quota">Kuota: <strong>25 Orang</strong></div>
+          <a href="#contact" class="btn btn-gold" style="padding:8px 18px;font-size:12px;">Lamar</a>
+        </div>
+      </div>
+      <!-- Job 6 -->
+      <div class="job-card reveal reveal-delay-3">
+        <div class="job-card-header">
+          <div><span class="badge badge-new">NEW</span></div>
+          <div style="text-align:right;font-size:11px;color:var(--gray);">Batas: 25 Mei</div>
+        </div>
+        <div class="job-card-body">
+          <div class="job-title">Pengelasan & Fabrikasi</div>
+          <div class="job-title-jp">溶接・板金作業員</div>
+          <div class="job-salary">¥190,000 <span>/ bulan</span></div>
+          <div class="job-meta">
+            <div class="job-meta-item"><span class="ico">📍</span> Osaka & Hyogo</div>
+            <div class="job-meta-item"><span class="ico">⏰</span> Kontrak 3 Tahun</div>
+            <div class="job-meta-item"><span class="ico">🎓</span> SMK Teknik / Pengalaman Las</div>
+            <div class="job-meta-item"><span class="ico">🗣️</span> JLPT N5 / Kursus HIT</div>
+          </div>
+        </div>
+        <div class="job-card-footer">
+          <div class="job-quota">Kuota: <strong>10 Orang</strong></div>
+          <a href="#contact" class="btn btn-gold" style="padding:8px 18px;font-size:12px;">Lamar</a>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:48px;" class="reveal">
+      <a href="#contact" class="btn btn-outline">Lihat Semua Lowongan →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAM ============ -->
+<section id="program">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Program Kami</div>
+      <h2 class="section-title"><span class="jp">研修プログラム</span>Program <span class="gold">Unggulan</span> HIT</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="program-grid">
+      <div class="program-card reveal">
+        <div class="program-card-img program-card-img-1">
+          🏭
+          <div class="kanji-overlay">技</div>
+        </div>
+        <div class="program-card-body">
+          <div class="program-num">Program 01</div>
+          <div class="program-name">Magang Industri (Tokutei Ginou)</div>
+          <div class="program-desc">Program magang kerja resmi di perusahaan Jepang dengan visa Tokutei Ginou (Specified Skilled Worker). Durasi 3 hingga 5 tahun.</div>
+          <div class="program-features">
+            <div class="program-feature">Persiapan Bahasa Jepang Intensif (6 bulan)</div>
+            <div class="program-feature">Pelatihan Keahlian Teknis Bersertifikat</div>
+            <div class="program-feature">Akomodasi & Tiket PP Ditanggung</div>
+            <div class="program-feature">Pendampingan selama di Jepang</div>
+          </div>
+          <a href="#contact" class="btn btn-gold" style="width:100%;justify-content:center;">Daftar Program Ini</a>
+        </div>
+      </div>
+      <div class="program-card reveal reveal-delay-1">
+        <div class="program-card-img program-card-img-2">
+          🏥
+          <div class="kanji-overlay">護</div>
+        </div>
+        <div class="program-card-body">
+          <div class="program-num">Program 02</div>
+          <div class="program-name">Kaigo (Perawatan Lansia)</div>
+          <div class="program-desc">Program penempatan khusus perawat lansia ke Jepang melalui jalur EPA dan Tokutei Ginou. Salah satu bidang dengan permintaan tertinggi.</div>
+          <div class="program-features">
+            <div class="program-feature">Kelas Bahasa Jepang + Terminologi Medis</div>
+            <div class="program-feature">Simulasi Perawatan sesuai Standar Jepang</div>
+            <div class="program-feature">Gaji Kompetitif ¥190,000+/bulan</div>
+            <div class="program-feature">Jalur Permanent Residence</div>
+          </div>
+          <a href="#contact" class="btn btn-gold" style="width:100%;justify-content:center;">Daftar Program Ini</a>
+        </div>
+      </div>
+      <div class="program-card reveal reveal-delay-2">
+        <div class="program-card-img program-card-img-3">
+          🌾
+          <div class="kanji-overlay">農</div>
+        </div>
+        <div class="program-card-body">
+          <div class="program-num">Program 03</div>
+          <div class="program-name">Agribisnis & Perikanan</div>
+          <div class="program-desc">Program penempatan ke sektor pertanian, perkebunan, dan perikanan Jepang. Cocok untuk kandidat dengan latar belakang pertanian atau yang ingin terjun ke bidang ini.</div>
+          <div class="program-features">
+            <div class="program-feature">Pelatihan Pertanian Modern ala Jepang</div>
+            <div class="program-feature">Penempatan di Daerah Pedesaan Jepang</div>
+            <div class="program-feature">Biaya Hidup Lebih Rendah, Tabungan Lebih Besar</div>
+            <div class="program-feature">Subsidi Uji Kompetensi JLPT</div>
+          </div>
+          <a href="#contact" class="btn btn-gold" style="width:100%;justify-content:center;">Daftar Program Ini</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEKTOR ============ -->
+<section id="sektor">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Bidang Kerja</div>
+      <h2 class="section-title"><span class="jp">就労分野</span>8 Sektor <span class="gold">Kerja Jepang</span></h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="sektor-grid">
+      <div class="sektor-card reveal">
+        <div class="sektor-icon">🏭</div>
+        <div class="sektor-name">Manufaktur & Otomotif</div>
+        <div class="sektor-jp">製造業</div>
+        <div class="sektor-count">52 Penempatan Aktif</div>
+      </div>
+      <div class="sektor-card reveal reveal-delay-1">
+        <div class="sektor-icon">🍱</div>
+        <div class="sektor-name">Pengolahan Makanan</div>
+        <div class="sektor-jp">食品加工</div>
+        <div class="sektor-count">38 Penempatan Aktif</div>
+      </div>
+      <div class="sektor-card reveal reveal-delay-2">
+        <div class="sektor-icon">🏗️</div>
+        <div class="sektor-name">Konstruksi</div>
+        <div class="sektor-jp">建設業</div>
+        <div class="sektor-count">29 Penempatan Aktif</div>
+      </div>
+      <div class="sektor-card reveal reveal-delay-3">
+        <div class="sektor-icon">🧑‍⚕️</div>
+        <div class="sektor-name">Perawatan Lansia</div>
+        <div class="sektor-jp">介護</div>
+        <div class="sektor-count">41 Penempatan Aktif</div>
+      </div>
+      <div class="sektor-card reveal reveal-delay-1">
+        <div class="sektor-icon">🌾</div>
+        <div class="sektor-name">Pertanian & Perkebunan</div>
+        <div class="sektor-jp">農業</div>
+        <div class="sektor-count">33 Penempatan Aktif</div>
+      </div>
+      <div class="sektor-card reveal reveal-delay-2">
+        <div class="sektor-icon">🐟</div>
+        <div class="sektor-name">Perikanan</div>
+        <div class="sektor-jp">漁業</div>
+        <div class="sektor-count">17 Penempatan Aktif</div>
+      </div>
+      <div class="sektor-card reveal reveal-delay-3">
+        <div class="sektor-icon">🔩</div>
+        <div class="sektor-name">Pengelasan</div>
+        <div class="sektor-jp">溶接</div>
+        <div class="sektor-count">22 Penempatan Aktif</div>
+      </div>
+      <div class="sektor-card reveal reveal-delay-4">
+        <div class="sektor-icon">🛳️</div>
+        <div class="sektor-name">Galangan Kapal</div>
+        <div class="sektor-jp">造船・舶用</div>
+        <div class="sektor-count">14 Penempatan Aktif</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BATCH REKRUTMEN ============ -->
+<section id="batch">
+  <div class="container">
+    <div class="batch-inner">
+      <div class="batch-content reveal">
+        <div class="section-label">Rekrutmen Berjalan</div>
+        <h2 class="batch-title">Bergabung dalam <span style="color:var(--gold);">Batch Rekrutmen</span> Terbaru Kami</h2>
+        <p class="batch-desc">
+          Kami membuka rekrutmen secara periodik setiap tahun. Setiap batch memiliki kuota terbatas dan seleksi ketat untuk memastikan kandidat terbaik yang berangkat ke Jepang.
+        </p>
+        <div class="batch-timeline">
+          <div class="batch-step">
+            <div class="batch-step-num">一</div>
+            <div class="batch-step-text">
+              <div class="t">Pendaftaran & Seleksi Berkas</div>
+              <div class="s">April — Mei 2025</div>
+            </div>
+          </div>
+          <div class="batch-step">
+            <div class="batch-step-num">二</div>
+            <div class="batch-step-text">
+              <div class="t">Tes Kesehatan & Wawancara</div>
+              <div class="s">Juni 2025</div>
+            </div>
+          </div>
+          <div class="batch-step">
+            <div class="batch-step-num">三</div>
+            <div class="batch-step-text">
+              <div class="t">Pelatihan Bahasa & Skill (6 Bulan)</div>
+              <div class="s">Juli — Desember 2025</div>
+            </div>
+          </div>
+          <div class="batch-step">
+            <div class="batch-step-num">四</div>
+            <div class="batch-step-text">
+              <div class="t">Penerbangan ke Jepang</div>
+              <div class="s">Januari 2026</div>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-gold">Daftar Batch 14 Sekarang →</a>
+      </div>
+      <div class="batch-visual reveal reveal-delay-2">
+        <div class="batch-card ornament-border">
+          <div class="bc-label">Batch Aktif Saat Ini</div>
+          <div class="bc-num">14<span class="bc-suffix">期</span></div>
+          <div class="bc-period">Rekrutmen April – Mei 2025</div>
+          <div class="batch-card-stats">
+            <div class="bc-stat">
+              <div class="v">85</div>
+              <div class="l">Kuota Total</div>
+            </div>
+            <div class="bc-stat">
+              <div class="v">43</div>
+              <div class="l">Sudah Daftar</div>
+            </div>
+            <div class="bc-stat">
+              <div class="v">42</div>
+              <div class="l">Sisa Kuota</div>
+            </div>
+            <div class="bc-stat">
+              <div class="v">8</div>
+              <div class="l">Bidang Tersedia</div>
+            </div>
+          </div>
+          <div class="batch-deadline">
+            ⚠️ Batas Pendaftaran: <strong>31 Mei 2025</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MITRA LPK ============ -->
+<section id="mitra">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Jaringan Satelit</div>
+      <h2 class="section-title"><span class="jp">連携LPK</span>Mitra <span class="gold">LPK</span> Terpercaya Kami</h2>
+      <p style="color:rgba(247,242,232,0.55);font-size:15px;margin-top:12px;max-width:560px;margin-left:auto;margin-right:auto;">
+        Kami bekerja sama dengan LPK-LPK terakreditasi di seluruh Indonesia sebagai mitra satelit resmi PT. Hashimoto Indo Trust.
+      </p>
+      <div class="gold-line"></div>
+    </div>
+    <div class="mitra-grid reveal">
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">橋</div>
+        <div class="mitra-name">LPK Sakura Mandiri</div>
+        <div class="mitra-city">📍 Bandung, Jawa Barat</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2015</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">富</div>
+        <div class="mitra-name">LPK Fuji Nusantara</div>
+        <div class="mitra-city">📍 Surabaya, Jawa Timur</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2016</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">桜</div>
+        <div class="mitra-name">LPK Nichi Indonesia</div>
+        <div class="mitra-city">📍 Semarang, Jawa Tengah</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2017</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">星</div>
+        <div class="mitra-name">LPK Hoshi Gemilang</div>
+        <div class="mitra-city">📍 Medan, Sumatera Utara</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2018</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">光</div>
+        <div class="mitra-name">LPK Hikari Prima</div>
+        <div class="mitra-city">📍 Makassar, Sulawesi</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2019</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">海</div>
+        <div class="mitra-name">LPK Umi Jaya</div>
+        <div class="mitra-city">📍 Denpasar, Bali</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2019</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">竹</div>
+        <div class="mitra-name">LPK Take Muda</div>
+        <div class="mitra-city">📍 Yogyakarta, DIY</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2020</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">山</div>
+        <div class="mitra-name">LPK Yama Persada</div>
+        <div class="mitra-city">📍 Palembang, Sumsel</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2021</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">金</div>
+        <div class="mitra-name">LPK Kin Training</div>
+        <div class="mitra-city">📍 Pekanbaru, Riau</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2021</div>
+      </div>
+      <div class="mitra-card">
+        <div class="mitra-logo-placeholder">月</div>
+        <div class="mitra-name">LPK Tsuki Borneo</div>
+        <div class="mitra-city">📍 Pontianak, Kalbar</div>
+        <div class="mitra-type">Mitra Resmi Sejak 2022</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px;" class="reveal">
+      <p style="font-size:13px;color:rgba(247,242,232,0.4);margin-bottom:16px;">Tertarik bergabung sebagai Mitra LPK Satelit?</p>
+      <a href="#contact" class="btn btn-outline">Daftar sebagai Mitra LPK</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US (USP) ============ -->
+<section id="usp" class="asanoha-bg">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Keunggulan Kami</div>
+      <h2 class="section-title"><span class="jp">選ばれる理由</span>Mengapa Memilih <span class="gold">HIT?</span></h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="usp-grid">
+      <div class="usp-card reveal">
+        <div class="usp-card-accent"></div>
+        <div class="usp-num">一</div>
+        <div class="usp-icon">🛡️</div>
+        <div class="usp-title">Legal & Terpercaya Penuh</div>
+        <div class="usp-desc">Beroperasi resmi dengan izin lengkap dari Kemnaker RI, terdaftar di JITCO Jepang, dan telah menempatkan lebih dari 2.400 tenaga kerja tanpa kasus penipuan sejak 2012.</div>
+      </div>
+      <div class="usp-card reveal reveal-delay-1">
+        <div class="usp-card-accent"></div>
+        <div class="usp-num">二</div>
+        <div class="usp-icon">🎓</div>
+        <div class="usp-title">Pelatihan Bahasa Intensif</div>
+        <div class="usp-desc">Program pelatihan bahasa Jepang 6 bulan dengan instruktur native speaker dan kurikulum terstandarisasi JLPT. Tingkat kelulusan tes bahasa mencapai 96% di batch terakhir.</div>
+      </div>
+      <div class="usp-card reveal reveal-delay-2">
+        <div class="usp-card-accent"></div>
+        <div class="usp-num">三</div>
+        <div class="usp-icon">🤝</div>
+        <div class="usp-title">Pendampingan End-to-End</div>
+        <div class="usp-desc">Tim kami hadir dari proses seleksi hingga 3 tahun masa kerja di Jepang. Tersedia customer service berbahasa Indonesia dan Jepang 24 jam untuk alumni yang membutuhkan bantuan.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALUMNI / TESTIMONIAL ============ -->
+<section id="alumni">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Suara Alumni</div>
+      <h2 class="section-title"><span class="jp">卒業生の声</span>Kisah Sukses <span class="gold">Alumni</span> Kami</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="alumni-grid">
+      <div class="alumni-card reveal">
+        <div class="alumni-quote">
+          "Sebelum bergabung dengan HIT, saya tidak tahu sama sekali tentang Jepang. Tim HIT sangat sabar membimbing saya dari nol hingga bisa berangkat. Kini saya sudah 2 tahun bekerja di Toyota Aichi dan bisa mengirim tabungan untuk keluarga di kampung."
+        </div>
+        <div class="alumni-author">
+          <div class="alumni-avatar">RH</div>
+          <div class="alumni-info">
+            <div class="name">Rahmat Hidayat</div>
+            <div class="loc">🏭 Operator Otomotif · Toyota, Aichi</div>
+          </div>
+        </div>
+        <div class="alumni-stars">★★★★★</div>
+      </div>
+      <div class="alumni-card reveal reveal-delay-1">
+        <div class="alumni-quote">
+          "Program Kaigo HIT benar-benar mengubah hidup saya. Pelatihan yang diberikan sangat komprehensif sehingga saya langsung bisa menyesuaikan diri saat tiba di fasilitas perawatan di Osaka. Proses legalisasi dokumen juga sangat lancar."
+        </div>
+        <div class="alumni-author">
+          <div class="alumni-avatar">SD</div>
+          <div class="alumni-info">
+            <div class="name">Sinta Dewi</div>
+            <div class="loc">🏥 Kaigo Fukushishi · Osaka</div>
+          </div>
+        </div>
+        <div class="alumni-stars">★★★★★</div>
+      </div>
+      <div class="alumni-card reveal reveal-delay-2">
+        <div class="alumni-quote">
+          "Awalnya ragu karena takut ditipu, tapi orang tua saya bisa melihat sendiri kantor HIT yang resmi dan bertemu stafnya langsung. Alhamdulillah sekarang sudah setahun di Hokkaido, penghasilan jauh melebihi target yang saya rencanakan."
+        </div>
+        <div class="alumni-author">
+          <div class="alumni-avatar">BW</div>
+          <div class="alumni-info">
+            <div class="name">Bagas Wicaksono</div>
+            <div class="loc">🌾 Pengolahan Makanan · Hokkaido</div>
+          </div>
+        </div>
+        <div class="alumni-stars">★★★★★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEGALITAS ============ -->
+<section id="legalitas">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Legalitas & Izin</div>
+      <h2 class="section-title"><span class="jp">認可・資格</span>Dijamin <span class="gold">Legal</span> & Resmi</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="legal-grid">
+      <div class="legal-card reveal">
+        <div class="legal-icon-wrap">📜</div>
+        <div>
+          <div class="legal-title">SIPPTKI Kemnaker RI</div>
+          <div class="legal-num">No. KEP-157/MEN/2012</div>
+          <div class="legal-desc">Surat Izin Pelaksana Penempatan TKI resmi dari Kementerian Ketenagakerjaan Republik Indonesia.</div>
+        </div>
+      </div>
+      <div class="legal-card reveal reveal-delay-1">
+        <div class="legal-icon-wrap">🏛️</div>
+        <div>
+          <div class="legal-title">Anggota JITCO Jepang</div>
+          <div class="legal-num">No. JITCO-2024-0891</div>
+          <div class="legal-desc">Terdaftar aktif di Japan International Trainee Cooperation Organization sebagai mitra pengirim resmi.</div>
+        </div>
+      </div>
+      <div class="legal-card reveal reveal-delay-2">
+        <div class="legal-icon-wrap">✅</div>
+        <div>
+          <div class="legal-title">Sertifikasi ISO 9001:2015</div>
+          <div class="legal-num">Cert. No. ID-QMS-20241107</div>
+          <div class="legal-desc">Sistem manajemen mutu berstandar internasional untuk memastikan layanan terbaik kepada kandidat dan mitra.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BERITA ============ -->
+<section id="berita">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Berita & Informasi</div>
+      <h2 class="section-title"><span class="jp">ニュース</span>Kabar Terkini dari <span class="gold">HIT</span></h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="news-grid">
+      <div class="news-card reveal">
+        <div class="news-img news-img-1">📰</div>
+        <div class="news-body">
+          <div class="news-cat">Pengumuman</div>
+          <div class="news-title">Pembukaan Pendaftaran Batch 14 — Kuota Terbatas</div>
+          <div class="news-excerpt">PT. Hashimoto Indo Trust resmi membuka pendaftaran Batch 14 dengan 85 kuota tersedia untuk 8 sektor kerja berbeda di Jepang.</div>
+          <div class="news-meta">
+            <span>📅 3 April 2026</span>
+            <span>👤 Tim HIT</span>
+          </div>
+        </div>
+      </div>
+      <div class="news-card reveal reveal-delay-1">
+        <div class="news-img news-img-2">📰</div>
+        <div class="news-body">
+          <div class="news-cat">Regulasi</div>
+          <div class="news-title">Perubahan Visa Tokutei Ginou 2025 — Apa yang Perlu Diketahui?</div>
+          <div class="news-excerpt">Pemerintah Jepang mengumumkan perluasan sektor Tokutei Ginou. Simak penjelasan tim legal HIT mengenai dampaknya bagi kandidat Indonesia.</div>
+          <div class="news-meta">
+            <span>📅 28 Maret 2026</span>
+            <span>👤 Tim Legal</span>
+          </div>
+        </div>
+      </div>
+      <div class="news-card reveal reveal-delay-2">
+        <div class="news-img news-img-3">📰</div>
+        <div class="news-body">
+          <div class="news-cat">Alumni</div>
+          <div class="news-title">85 Alumni Batch 13 Berhasil Kembali dengan Tabungan Impian</div>
+          <div class="news-excerpt">Dalam ceremony kelulusan Batch 13, sebanyak 85 alumni HIT pulang ke Indonesia dengan rata-rata tabungan Rp 180 juta setelah 3 tahun bekerja di Jepang.</div>
+          <div class="news-meta">
+            <span>📅 15 Maret 2026</span>
+            <span>👤 Tim HIT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="container">
+    <div class="faq-inner">
+      <div class="faq-sidebar reveal">
+        <div class="section-label">Pertanyaan Umum</div>
+        <h2 class="section-title" style="font-size:28px;"><span class="jp">よくある質問</span>Ada <span class="gold">Pertanyaan?</span></h2>
+        <div class="gold-line"></div>
+        <p style="margin-top:20px;">
+          Kami menjawab pertanyaan yang paling sering diajukan oleh calon peserta dan keluarga mereka. Tidak menemukan jawaban yang Anda cari?
+        </p>
+        <div class="faq-contact">
+          <div class="fc-label">Hubungi Kami Langsung</div>
+          <div class="fc-num">+62 812-3456-7890</div>
+          <div class="fc-sub">Senin–Sabtu, 08.00–17.00 WIB</div>
+          <a href="#contact" class="btn btn-outline" style="margin-top:16px;width:100%;justify-content:center;font-size:12px;">Kirim Pertanyaan →</a>
+        </div>
+      </div>
+      <div class="faq-list reveal reveal-delay-2">
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Berapa biaya untuk mendaftar program HIT?
+            <div class="faq-arrow">+</div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Pendaftaran awal di HIT <strong>tidak dipungut biaya apapun</strong>. Biaya baru muncul setelah kandidat dinyatakan lolos seleksi dan masuk ke tahap pelatihan intensif. Rincian biaya akan dijelaskan secara transparan dalam MOU yang ditandatangani bersama, sesuai ketentuan Kemnaker RI.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Apa saja persyaratan dasar untuk mendaftar?
+            <div class="faq-arrow">+</div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Persyaratan umum: WNI, usia 18–35 tahun, pendidikan minimal SMA/SMK, sehat jasmani dan rohani, tidak bertato/tindik berlebihan, tidak pernah dipenjara, dan bersedia menjalani pelatihan fulltime selama 6 bulan. Persyaratan spesifik tiap bidang kerja dapat berbeda.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Apakah wajib bisa berbahasa Jepang sebelum mendaftar?
+            <div class="faq-arrow">+</div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Tidak wajib. HIT menyediakan program pelatihan bahasa Jepang intensif selama 6 bulan sebelum keberangkatan. Namun, kandidat yang sudah memiliki JLPT N5 atau N4 akan mendapat nilai plus dalam proses seleksi.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Berapa gaji yang akan diterima di Jepang?
+            <div class="faq-arrow">+</div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Gaji bervariasi tergantung bidang kerja dan prefektur penempatan, berkisar antara <strong>¥155,000 hingga ¥210,000 per bulan</strong>. Selain gaji pokok, terdapat tunjangan lembur, tunjangan kedatangan, dan bonus tahunan dari perusahaan Jepang. Akomodasi umumnya difasilitasi perusahaan dengan potongan sewa yang sangat terjangkau.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Bagaimana proses seleksi berlangsung?
+            <div class="faq-arrow">+</div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Seleksi terdiri dari: (1) Seleksi berkas administrasi, (2) Tes fisik dan kesehatan awal, (3) Tes tertulis dan wawancara motivasi, (4) Medical check-up lengkap, (5) Interview langsung dengan perwakilan perusahaan Jepang (untuk beberapa bidang). Seluruh proses memakan waktu sekitar 1–2 bulan.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Apakah ada jaminan penempatan setelah pelatihan?
+            <div class="faq-arrow">+</div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              HIT berkomitmen menempatkan 100% peserta yang berhasil lulus pelatihan dan lolos interview perusahaan Jepang. Tingkat penempatan kami secara historis mencapai 98%. Bagi yang tidak berhasil di interview pertama, kami akan memfasilitasi kesempatan interview ulang di batch berikutnya tanpa biaya tambahan.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="asanoha-bg">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info reveal">
+        <div class="section-label">Hubungi Kami</div>
+        <h3>Mulai Perjalanan <span style="color:var(--gold);">Karir Jepang</span> Anda Sekarang</h3>
+        <p>Isi formulir pendaftaran atau hubungi kami melalui saluran di bawah ini. Tim konsultan kami siap membantu Anda 6 hari dalam seminggu.</p>
+        <div class="contact-list">
+          <div class="contact-item">
+            <div class="ico-wrap">📍</div>
+            <div class="txt">
+              <div class="t">Kantor Pusat</div>
+              <div class="s">Jl. Raya Soreang No. 88, Bandung, Jawa Barat 40911</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ico-wrap">📞</div>
+            <div class="txt">
+              <div class="t">Telepon / WhatsApp</div>
+              <div class="s">+62 812-3456-7890 (08.00–17.00 WIB)</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ico-wrap">✉️</div>
+            <div class="txt">
+              <div class="t">Email Resmi</div>
+              <div class="s">info@hashimotoindotrust.co.id</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ico-wrap">⏰</div>
+            <div class="txt">
+              <div class="t">Jam Operasional</div>
+              <div class="s">Senin–Sabtu, 08.00–17.00 WIB</div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:20px;">
+          <a href="https://wa.me/6281234567890" class="btn btn-gold">💬 WhatsApp Sekarang</a>
+          <div class="seal-stamp" style="font-size:9px;width:70px;height:70px;">認定<br>合法<br>会社</div>
+        </div>
+      </div>
+      <div class="contact-form reveal reveal-delay-2">
+        <h4>Formulir Pendaftaran / Konsultasi</h4>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Nama sesuai KTP">
+          </div>
+          <div class="form-group">
+            <label>No. WhatsApp</label>
+            <input type="tel" placeholder="+62 8xx-xxxx-xxxx">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Usia</label>
+            <input type="number" placeholder="Contoh: 22">
+          </div>
+          <div class="form-group">
+            <label>Pendidikan Terakhir</label>
+            <select>
+              <option value="">Pilih Pendidikan</option>
+              <option>SMP / Sederajat</option>
+              <option>SMA / SMK Sederajat</option>
+              <option>D3 / Diploma</option>
+              <option>S1 / Sarjana</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Bidang / Program Diminati</label>
+          <select>
+            <option value="">Pilih Bidang Kerja</option>
+            <option>Manufaktur & Otomotif</option>
+            <option>Pengolahan Makanan</option>
+            <option>Konstruksi</option>
+            <option>Perawatan Lansia (Kaigo)</option>
+            <option>Pertanian & Perkebunan</option>
+            <option>Perikanan</option>
+            <option>Pengelasan</option>
+            <option>Galangan Kapal</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Kemampuan Bahasa Jepang</label>
+          <select>
+            <option value="">Pilih Level</option>
+            <option>Belum bisa sama sekali</option>
+            <option>Sedikit-sedikit (dasar)</option>
+            <option>N5 / Lulus Kursus Dasar</option>
+            <option>N4 / Menengah</option>
+            <option>N3 ke atas</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Pesan / Pertanyaan (Opsional)</label>
+          <textarea placeholder="Ceritakan sedikit tentang diri Anda atau pertanyaan yang ingin Anda tanyakan..."></textarea>
+        </div>
+        <button class="btn btn-gold" style="width:100%;justify-content:center;padding:16px;" onclick="submitForm()">
+          ◆ Kirim Pendaftaran / Konsultasi
+        </button>
+        <p style="font-size:11px;color:rgba(247,242,232,0.3);text-align:center;margin-top:12px;">
+          Data Anda aman dan tidak akan disalahgunakan. Tim kami akan menghubungi dalam 1×24 jam.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+          <div class="logo-mark">橋</div>
+          <div>
+            <div style="font-family:var(--font-head);font-size:15px;font-weight:700;color:var(--white);">Hashimoto Indo Trust</div>
+            <div style="font-size:10px;color:var(--gold);letter-spacing:2px;">LPK JAPAN PLACEMENT</div>
+          </div>
+        </div>
+        <p>Jembatan terpercaya menuju karir impian di Jepang. Resmi, aman, dan berpengalaman sejak 2012.</p>
+        <div class="footer-social">
+          <a href="#">📘</a>
+          <a href="#">📸</a>
+          <a href="#">▶️</a>
+          <a href="#">🐦</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Program & Layanan</h5>
+        <ul>
+          <li><a href="#jobs">Lowongan Kerja</a></li>
+          <li><a href="#program">Magang Industri</a></li>
+          <li><a href="#program">Program Kaigo</a></li>
+          <li><a href="#program">Agribisnis</a></li>
+          <li><a href="#batch">Batch Rekrutmen</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Informasi</h5>
+        <ul>
+          <li><a href="#usp">Tentang HIT</a></li>
+          <li><a href="#alumni">Testimoni Alumni</a></li>
+          <li><a href="#legalitas">Legalitas</a></li>
+          <li><a href="#berita">Berita & Blog</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <ul>
+          <li><a href="#">📍 Soreang, Bandung</a></li>
+          <li><a href="#">📞 +62 812-3456-7890</a></li>
+          <li><a href="#">✉️ info@hit.co.id</a></li>
+          <li><a href="#mitra">🤝 Daftar Mitra LPK</a></li>
+          <li><a href="#contact">📋 Form Pendaftaran</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 PT. Hashimoto Indo Trust. Seluruh hak cipta dilindungi undang-undang.</p>
+      <p>Izin Kemnaker RI No. KEP-157/MEN/2012 · Anggota JITCO Jepang · ISO 9001:2015</p>
+      <div class="jp-seal">橋本インドネシア・トラスト</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ JAVASCRIPT ============ -->
+<script>
+/* --- Navbar Scroll Effect --- */
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) navbar.classList.add('scrolled');
+  else navbar.classList.remove('scrolled');
+});
+
+/* --- Mobile Menu --- */
+function toggleMenu() {
+  const menu = document.getElementById('mobile-menu');
+  const ham  = document.getElementById('hamburger');
+  menu.classList.toggle('open');
+  ham.classList.toggle('open');
+}
+document.querySelectorAll('#mobile-menu a').forEach(a => {
+  a.addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.remove('open');
+    document.getElementById('hamburger').classList.remove('open');
+  });
+});
+
+/* --- Hero Slideshow --- */
+const slides = document.querySelectorAll('.hero-slide');
+const inds   = document.querySelectorAll('.hero-ind');
+let current  = 0, timer;
+
+function goSlide(n) {
+  slides[current].classList.remove('active');
+  inds[current].classList.remove('active');
+  current = n;
+  slides[current].classList.add('active');
+  inds[current].classList.add('active');
+  clearInterval(timer);
+  timer = setInterval(nextSlide, 5500);
+}
+function nextSlide() {
+  goSlide((current + 1) % slides.length);
+}
+timer = setInterval(nextSlide, 5500);
+
+/* --- Scroll Reveal --- */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+/* --- Count-Up Animation --- */
+const countObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const el  = e.target;
+      const end = parseInt(el.dataset.target);
+      const dur = 1800;
+      const step = 16;
+      const inc  = end / (dur / step);
+      let val = 0;
+      const t = setInterval(() => {
+        val += inc;
+        if (val >= end) { val = end; clearInterval(t); }
+        el.textContent = Math.floor(val).toLocaleString('id-ID');
+      }, step);
+      countObserver.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('.counter').forEach(el => countObserver.observe(el));
+
+/* --- FAQ Accordion --- */
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+/* --- Language Toggle --- */
+document.getElementById('lang-id').addEventListener('click', function(){
+  this.classList.add('active');
+  document.getElementById('lang-jp').classList.remove('active');
+});
+document.getElementById('lang-jp').addEventListener('click', function(){
+  this.classList.add('active');
+  document.getElementById('lang-id').classList.remove('active');
+  alert('Fitur terjemahan Bahasa Jepang akan segera tersedia 🎌');
+});
+
+/* --- Form Submit --- */
+function submitForm() {
+  alert('Terima kasih! Formulir Anda telah dikirim.\nTim HIT akan menghubungi Anda dalam 1×24 jam. 🎌');
+}
+
+/* --- Smooth Scroll for anchor links --- */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      const offset = navbar.offsetHeight + 16;
+      window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
